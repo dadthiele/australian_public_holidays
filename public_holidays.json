@@ -1,9 +1,9 @@
 {
-  "help": "https://github.com/dadthiele/australian_public_holidays",
+  "help": "",
   "success": true,
   "result": {
     "include_total": true,
-    "limit": 284,
+    "limit": 343,
     "records_format": "objects",
     "resource_id": "scraped",
     "total_estimation_threshold": null,
@@ -1703,7 +1703,7 @@
       {
         "_id": 189,
         "ID": "189",
-        "Date": "20240101",
+        "Date": "20200101",
         "Holiday Name": "New Year's Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
@@ -1712,7 +1712,7 @@
       {
         "_id": 190,
         "ID": "190",
-        "Date": "20240126",
+        "Date": "20200127",
         "Holiday Name": "Australia Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
@@ -1721,7 +1721,7 @@
       {
         "_id": 191,
         "ID": "191",
-        "Date": "20240311",
+        "Date": "20200309",
         "Holiday Name": "Labour Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
@@ -1730,7 +1730,7 @@
       {
         "_id": 192,
         "ID": "192",
-        "Date": "20240329",
+        "Date": "20200410",
         "Holiday Name": "Good Friday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
@@ -1739,7 +1739,7 @@
       {
         "_id": 193,
         "ID": "193",
-        "Date": "20240330",
+        "Date": "20200411",
         "Holiday Name": "Saturday before Easter Sunday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
@@ -1748,7 +1748,7 @@
       {
         "_id": 194,
         "ID": "194",
-        "Date": "20240331",
+        "Date": "20200412",
         "Holiday Name": "Easter Sunday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
@@ -1757,7 +1757,7 @@
       {
         "_id": 195,
         "ID": "195",
-        "Date": "20240401",
+        "Date": "20200413",
         "Holiday Name": "Easter Monday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
@@ -1766,7 +1766,7 @@
       {
         "_id": 196,
         "ID": "196",
-        "Date": "20240425",
+        "Date": "20200425",
         "Holiday Name": "ANZAC Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
@@ -1775,8 +1775,8 @@
       {
         "_id": 197,
         "ID": "197",
-        "Date": "20240610",
-        "Holiday Name": "King's Birthday",
+        "Date": "20200608",
+        "Holiday Name": "Queen's Birthday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1784,7 +1784,7 @@
       {
         "_id": 198,
         "ID": "198",
-        "Date": "20240927",
+        "Date": "20201023",
         "Holiday Name": "Friday before the AFL Grand Final",
         "Information": "Friday before the AFL Grand Final. Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
@@ -1793,7 +1793,7 @@
       {
         "_id": 199,
         "ID": "199",
-        "Date": "20241105",
+        "Date": "20201103",
         "Holiday Name": "Melbourne Cup",
         "Information": "Melbourne Cup Day public holiday for Victoria, unless an alternate local holiday has been arranged by a non-metropolitan council. Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
@@ -1802,7 +1802,7 @@
       {
         "_id": 200,
         "ID": "200",
-        "Date": "20241225",
+        "Date": "20201225",
         "Holiday Name": "Christmas Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
@@ -1811,7 +1811,7 @@
       {
         "_id": 201,
         "ID": "201",
-        "Date": "20241226",
+        "Date": "20201226",
         "Holiday Name": "Boxing Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
@@ -1820,8 +1820,8 @@
       {
         "_id": 202,
         "ID": "202",
-        "Date": "20250101",
-        "Holiday Name": "New Year's Day",
+        "Date": "20201228",
+        "Holiday Name": "Boxing Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1829,8 +1829,8 @@
       {
         "_id": 203,
         "ID": "203",
-        "Date": "20250127",
-        "Holiday Name": "Australia Day",
+        "Date": "20210101",
+        "Holiday Name": "New Year's Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1838,8 +1838,8 @@
       {
         "_id": 204,
         "ID": "204",
-        "Date": "20250310",
-        "Holiday Name": "Labour Day",
+        "Date": "20210126",
+        "Holiday Name": "Australia Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1847,8 +1847,8 @@
       {
         "_id": 205,
         "ID": "205",
-        "Date": "20250418",
-        "Holiday Name": "Good Friday",
+        "Date": "20210308",
+        "Holiday Name": "Labour Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1856,8 +1856,8 @@
       {
         "_id": 206,
         "ID": "206",
-        "Date": "20250419",
-        "Holiday Name": "Saturday before Easter Sunday",
+        "Date": "20210402",
+        "Holiday Name": "Good Friday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1865,8 +1865,8 @@
       {
         "_id": 207,
         "ID": "207",
-        "Date": "20250420",
-        "Holiday Name": "Easter Sunday",
+        "Date": "20210403",
+        "Holiday Name": "Saturday before Easter Sunday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1874,8 +1874,8 @@
       {
         "_id": 208,
         "ID": "208",
-        "Date": "20250421",
-        "Holiday Name": "Easter Monday",
+        "Date": "20210404",
+        "Holiday Name": "Easter Sunday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1883,8 +1883,8 @@
       {
         "_id": 209,
         "ID": "209",
-        "Date": "20250425",
-        "Holiday Name": "ANZAC Day",
+        "Date": "20210405",
+        "Holiday Name": "Easter Monday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1892,8 +1892,8 @@
       {
         "_id": 210,
         "ID": "210",
-        "Date": "20250609",
-        "Holiday Name": "King's Birthday",
+        "Date": "20210425",
+        "Holiday Name": "ANZAC Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1901,35 +1901,35 @@
       {
         "_id": 211,
         "ID": "211",
-        "Date": "20250926",
-        "Holiday Name": "Friday before the AFL Grand Final",
-        "Information": "Friday before the AFL Grand Final. Public holiday in Victoria.",
+        "Date": "20210614",
+        "Holiday Name": "Queen's Birthday",
+        "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
       },
       {
         "_id": 212,
         "ID": "212",
-        "Date": "20251104",
-        "Holiday Name": "Melbourne Cup",
-        "Information": "Melbourne Cup Day public holiday for Victoria, unless an alternate local holiday has been arranged by a non-metropolitan council. Public holiday in Victoria.",
+        "Date": "20210924",
+        "Holiday Name": "Friday before the AFL Grand Final",
+        "Information": "Friday before the AFL Grand Final. Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
       },
       {
         "_id": 213,
         "ID": "213",
-        "Date": "20251225",
-        "Holiday Name": "Christmas Day",
-        "Information": "Public holiday in Victoria.",
+        "Date": "20211102",
+        "Holiday Name": "Melbourne Cup",
+        "Information": "Melbourne Cup Day public holiday for Victoria, unless an alternate local holiday has been arranged by a non-metropolitan council. Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
       },
       {
         "_id": 214,
         "ID": "214",
-        "Date": "20251226",
-        "Holiday Name": "Boxing Day",
+        "Date": "20211225",
+        "Holiday Name": "Christmas Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1937,8 +1937,8 @@
       {
         "_id": 215,
         "ID": "215",
-        "Date": "20260101",
-        "Holiday Name": "New Year's Day",
+        "Date": "20211227",
+        "Holiday Name": "Christmas Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1946,8 +1946,8 @@
       {
         "_id": 216,
         "ID": "216",
-        "Date": "20260126",
-        "Holiday Name": "Australia Day",
+        "Date": "20211226",
+        "Holiday Name": "Boxing Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1955,8 +1955,8 @@
       {
         "_id": 217,
         "ID": "217",
-        "Date": "20260309",
-        "Holiday Name": "Labour Day",
+        "Date": "20211228",
+        "Holiday Name": "Boxing Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1964,8 +1964,8 @@
       {
         "_id": 218,
         "ID": "218",
-        "Date": "20260403",
-        "Holiday Name": "Good Friday",
+        "Date": "20220101",
+        "Holiday Name": "New Year's Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1973,8 +1973,8 @@
       {
         "_id": 219,
         "ID": "219",
-        "Date": "20260404",
-        "Holiday Name": "Saturday before Easter Sunday",
+        "Date": "20220103",
+        "Holiday Name": "New Year's Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1982,8 +1982,8 @@
       {
         "_id": 220,
         "ID": "220",
-        "Date": "20260405",
-        "Holiday Name": "Easter Sunday",
+        "Date": "20220126",
+        "Holiday Name": "Australia Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -1991,8 +1991,8 @@
       {
         "_id": 221,
         "ID": "221",
-        "Date": "20260406",
-        "Holiday Name": "Easter Monday",
+        "Date": "20220314",
+        "Holiday Name": "Labour Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2000,8 +2000,8 @@
       {
         "_id": 222,
         "ID": "222",
-        "Date": "20260425",
-        "Holiday Name": "ANZAC Day",
+        "Date": "20220415",
+        "Holiday Name": "Good Friday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2009,8 +2009,8 @@
       {
         "_id": 223,
         "ID": "223",
-        "Date": "20260608",
-        "Holiday Name": "King's Birthday",
+        "Date": "20220416",
+        "Holiday Name": "Saturday before Easter Sunday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2018,26 +2018,26 @@
       {
         "_id": 224,
         "ID": "224",
-        "Date": "TBD",
-        "Holiday Name": "Friday before the AFL Grand Final",
-        "Information": "Date subject to AFL Grand Final schedule. Public holiday in Victoria.",
+        "Date": "20220417",
+        "Holiday Name": "Easter Sunday",
+        "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
       },
       {
         "_id": 225,
         "ID": "225",
-        "Date": "20261103",
-        "Holiday Name": "Melbourne Cup",
-        "Information": "Melbourne Cup Day public holiday for Victoria, unless an alternate local holiday has been arranged by a non-metropolitan council. Public holiday in Victoria.",
+        "Date": "20220418",
+        "Holiday Name": "Easter Monday",
+        "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
       },
       {
         "_id": 226,
         "ID": "226",
-        "Date": "20261225",
-        "Holiday Name": "Christmas Day",
+        "Date": "20220425",
+        "Holiday Name": "ANZAC Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2045,8 +2045,8 @@
       {
         "_id": 227,
         "ID": "227",
-        "Date": "20261226",
-        "Holiday Name": "Boxing Day",
+        "Date": "20220613",
+        "Holiday Name": "Queen's Birthday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2054,8 +2054,8 @@
       {
         "_id": 228,
         "ID": "228",
-        "Date": "20261228",
-        "Holiday Name": "Boxing Day",
+        "Date": "20220922",
+        "Holiday Name": "National Day of Mourning",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2063,26 +2063,26 @@
       {
         "_id": 229,
         "ID": "229",
-        "Date": "20270101",
-        "Holiday Name": "New Year's Day",
-        "Information": "Public holiday in Victoria.",
+        "Date": "20220923",
+        "Holiday Name": "Friday before the AFL Grand Final",
+        "Information": "Friday before the AFL Grand Final. Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
       },
       {
         "_id": 230,
         "ID": "230",
-        "Date": "20270126",
-        "Holiday Name": "Australia Day",
-        "Information": "Public holiday in Victoria.",
+        "Date": "20221101",
+        "Holiday Name": "Melbourne Cup",
+        "Information": "Melbourne Cup Day public holiday for Victoria, unless an alternate local holiday has been arranged by a non-metropolitan council. Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
       },
       {
         "_id": 231,
         "ID": "231",
-        "Date": "20270308",
-        "Holiday Name": "Labour Day",
+        "Date": "20221225",
+        "Holiday Name": "Christmas Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2090,8 +2090,8 @@
       {
         "_id": 232,
         "ID": "232",
-        "Date": "20270326",
-        "Holiday Name": "Good Friday",
+        "Date": "20221227",
+        "Holiday Name": "Christmas Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2099,8 +2099,8 @@
       {
         "_id": 233,
         "ID": "233",
-        "Date": "20270327",
-        "Holiday Name": "Saturday before Easter Sunday",
+        "Date": "20221226",
+        "Holiday Name": "Boxing Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2108,8 +2108,8 @@
       {
         "_id": 234,
         "ID": "234",
-        "Date": "20270328",
-        "Holiday Name": "Easter Sunday",
+        "Date": "20230101",
+        "Holiday Name": "New Year's Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2117,8 +2117,8 @@
       {
         "_id": 235,
         "ID": "235",
-        "Date": "20270329",
-        "Holiday Name": "Easter Monday",
+        "Date": "20230102",
+        "Holiday Name": "New Year's Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2126,8 +2126,8 @@
       {
         "_id": 236,
         "ID": "236",
-        "Date": "20270425",
-        "Holiday Name": "ANZAC Day",
+        "Date": "20230126",
+        "Holiday Name": "Australia Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2135,8 +2135,8 @@
       {
         "_id": 237,
         "ID": "237",
-        "Date": "20270614",
-        "Holiday Name": "King's Birthday",
+        "Date": "20230313",
+        "Holiday Name": "Labour Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2144,26 +2144,26 @@
       {
         "_id": 238,
         "ID": "238",
-        "Date": "TBD",
-        "Holiday Name": "Friday before the AFL Grand Final",
-        "Information": "Date subject to AFL Grand Final schedule. Public holiday in Victoria.",
+        "Date": "20230407",
+        "Holiday Name": "Good Friday",
+        "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
       },
       {
         "_id": 239,
         "ID": "239",
-        "Date": "20271102",
-        "Holiday Name": "Melbourne Cup",
-        "Information": "Melbourne Cup Day public holiday for Victoria, unless an alternate local holiday has been arranged by a non-metropolitan council. Public holiday in Victoria.",
+        "Date": "20230408",
+        "Holiday Name": "Saturday before Easter Sunday",
+        "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
       },
       {
         "_id": 240,
         "ID": "240",
-        "Date": "20271225",
-        "Holiday Name": "Christmas Day",
+        "Date": "20230409",
+        "Holiday Name": "Easter Sunday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2171,8 +2171,8 @@
       {
         "_id": 241,
         "ID": "241",
-        "Date": "20271227",
-        "Holiday Name": "Christmas Day",
+        "Date": "20230410",
+        "Holiday Name": "Easter Monday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2180,8 +2180,8 @@
       {
         "_id": 242,
         "ID": "242",
-        "Date": "20271226",
-        "Holiday Name": "Boxing Day",
+        "Date": "20230425",
+        "Holiday Name": "ANZAC Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2189,8 +2189,8 @@
       {
         "_id": 243,
         "ID": "243",
-        "Date": "20271228",
-        "Holiday Name": "Boxing Day",
+        "Date": "20230612",
+        "Holiday Name": "King's Birthday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2198,26 +2198,26 @@
       {
         "_id": 244,
         "ID": "244",
-        "Date": "20280101",
-        "Holiday Name": "New Year's Day",
-        "Information": "Public holiday in Victoria.",
+        "Date": "20230929",
+        "Holiday Name": "Friday before the AFL Grand Final",
+        "Information": "Friday before the AFL Grand Final. Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
       },
       {
         "_id": 245,
         "ID": "245",
-        "Date": "20280103",
-        "Holiday Name": "New Year's Day",
-        "Information": "Public holiday in Victoria.",
+        "Date": "20231107",
+        "Holiday Name": "Melbourne Cup",
+        "Information": "Melbourne Cup Day public holiday for Victoria, unless an alternate local holiday has been arranged by a non-metropolitan council. Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
       },
       {
         "_id": 246,
         "ID": "246",
-        "Date": "20280126",
-        "Holiday Name": "Australia Day",
+        "Date": "20231225",
+        "Holiday Name": "Christmas Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2225,8 +2225,8 @@
       {
         "_id": 247,
         "ID": "247",
-        "Date": "20280313",
-        "Holiday Name": "Labour Day",
+        "Date": "20231226",
+        "Holiday Name": "Boxing Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2234,8 +2234,8 @@
       {
         "_id": 248,
         "ID": "248",
-        "Date": "20280414",
-        "Holiday Name": "Good Friday",
+        "Date": "20240101",
+        "Holiday Name": "New Year's Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2243,8 +2243,8 @@
       {
         "_id": 249,
         "ID": "249",
-        "Date": "20280415",
-        "Holiday Name": "Saturday before Easter Sunday",
+        "Date": "20240126",
+        "Holiday Name": "Australia Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2252,8 +2252,8 @@
       {
         "_id": 250,
         "ID": "250",
-        "Date": "20280416",
-        "Holiday Name": "Easter Sunday",
+        "Date": "20240311",
+        "Holiday Name": "Labour Day",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2261,8 +2261,8 @@
       {
         "_id": 251,
         "ID": "251",
-        "Date": "20280417",
-        "Holiday Name": "Easter Monday",
+        "Date": "20240329",
+        "Holiday Name": "Good Friday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2270,8 +2270,8 @@
       {
         "_id": 252,
         "ID": "252",
-        "Date": "20280425",
-        "Holiday Name": "ANZAC Day",
+        "Date": "20240330",
+        "Holiday Name": "Saturday before Easter Sunday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2279,8 +2279,8 @@
       {
         "_id": 253,
         "ID": "253",
-        "Date": "20280612",
-        "Holiday Name": "King's Birthday",
+        "Date": "20240331",
+        "Holiday Name": "Easter Sunday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2288,26 +2288,26 @@
       {
         "_id": 254,
         "ID": "254",
-        "Date": "TBD",
-        "Holiday Name": "Friday before the AFL Grand Final",
-        "Information": "Date subject to AFL Grand Final schedule. Public holiday in Victoria.",
+        "Date": "20240401",
+        "Holiday Name": "Easter Monday",
+        "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
       },
       {
         "_id": 255,
         "ID": "255",
-        "Date": "20281107",
-        "Holiday Name": "Melbourne Cup",
-        "Information": "Melbourne Cup Day public holiday for Victoria, unless an alternate local holiday has been arranged by a non-metropolitan council. Public holiday in Victoria.",
+        "Date": "20240425",
+        "Holiday Name": "ANZAC Day",
+        "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
       },
       {
         "_id": 256,
         "ID": "256",
-        "Date": "20281225",
-        "Holiday Name": "Christmas Day",
+        "Date": "20240610",
+        "Holiday Name": "King's Birthday",
         "Information": "Public holiday in Victoria.",
         "More Information": "https://business.vic.gov.au/business-information/public-holidays",
         "Jurisdiction": "vic"
@@ -2315,6 +2315,537 @@
       {
         "_id": 257,
         "ID": "257",
+        "Date": "20240927",
+        "Holiday Name": "Friday before the AFL Grand Final",
+        "Information": "Friday before the AFL Grand Final. Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 258,
+        "ID": "258",
+        "Date": "20241105",
+        "Holiday Name": "Melbourne Cup",
+        "Information": "Melbourne Cup Day public holiday for Victoria, unless an alternate local holiday has been arranged by a non-metropolitan council. Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 259,
+        "ID": "259",
+        "Date": "20241225",
+        "Holiday Name": "Christmas Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 260,
+        "ID": "260",
+        "Date": "20241226",
+        "Holiday Name": "Boxing Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 261,
+        "ID": "261",
+        "Date": "20250101",
+        "Holiday Name": "New Year's Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 262,
+        "ID": "262",
+        "Date": "20250127",
+        "Holiday Name": "Australia Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 263,
+        "ID": "263",
+        "Date": "20250310",
+        "Holiday Name": "Labour Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 264,
+        "ID": "264",
+        "Date": "20250418",
+        "Holiday Name": "Good Friday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 265,
+        "ID": "265",
+        "Date": "20250419",
+        "Holiday Name": "Saturday before Easter Sunday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 266,
+        "ID": "266",
+        "Date": "20250420",
+        "Holiday Name": "Easter Sunday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 267,
+        "ID": "267",
+        "Date": "20250421",
+        "Holiday Name": "Easter Monday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 268,
+        "ID": "268",
+        "Date": "20250425",
+        "Holiday Name": "ANZAC Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 269,
+        "ID": "269",
+        "Date": "20250609",
+        "Holiday Name": "King's Birthday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 270,
+        "ID": "270",
+        "Date": "20250926",
+        "Holiday Name": "Friday before the AFL Grand Final",
+        "Information": "Friday before the AFL Grand Final. Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 271,
+        "ID": "271",
+        "Date": "20251104",
+        "Holiday Name": "Melbourne Cup",
+        "Information": "Melbourne Cup Day public holiday for Victoria, unless an alternate local holiday has been arranged by a non-metropolitan council. Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 272,
+        "ID": "272",
+        "Date": "20251225",
+        "Holiday Name": "Christmas Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 273,
+        "ID": "273",
+        "Date": "20251226",
+        "Holiday Name": "Boxing Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 274,
+        "ID": "274",
+        "Date": "20260101",
+        "Holiday Name": "New Year's Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 275,
+        "ID": "275",
+        "Date": "20260126",
+        "Holiday Name": "Australia Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 276,
+        "ID": "276",
+        "Date": "20260309",
+        "Holiday Name": "Labour Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 277,
+        "ID": "277",
+        "Date": "20260403",
+        "Holiday Name": "Good Friday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 278,
+        "ID": "278",
+        "Date": "20260404",
+        "Holiday Name": "Saturday before Easter Sunday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 279,
+        "ID": "279",
+        "Date": "20260405",
+        "Holiday Name": "Easter Sunday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 280,
+        "ID": "280",
+        "Date": "20260406",
+        "Holiday Name": "Easter Monday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 281,
+        "ID": "281",
+        "Date": "20260425",
+        "Holiday Name": "ANZAC Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 282,
+        "ID": "282",
+        "Date": "20260608",
+        "Holiday Name": "King's Birthday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 283,
+        "ID": "283",
+        "Date": "TBD",
+        "Holiday Name": "Friday before the AFL Grand Final",
+        "Information": "Date subject to AFL Grand Final schedule. Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 284,
+        "ID": "284",
+        "Date": "20261103",
+        "Holiday Name": "Melbourne Cup",
+        "Information": "Melbourne Cup Day public holiday for Victoria, unless an alternate local holiday has been arranged by a non-metropolitan council. Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 285,
+        "ID": "285",
+        "Date": "20261225",
+        "Holiday Name": "Christmas Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 286,
+        "ID": "286",
+        "Date": "20261226",
+        "Holiday Name": "Boxing Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 287,
+        "ID": "287",
+        "Date": "20261228",
+        "Holiday Name": "Boxing Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 288,
+        "ID": "288",
+        "Date": "20270101",
+        "Holiday Name": "New Year's Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 289,
+        "ID": "289",
+        "Date": "20270126",
+        "Holiday Name": "Australia Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 290,
+        "ID": "290",
+        "Date": "20270308",
+        "Holiday Name": "Labour Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 291,
+        "ID": "291",
+        "Date": "20270326",
+        "Holiday Name": "Good Friday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 292,
+        "ID": "292",
+        "Date": "20270327",
+        "Holiday Name": "Saturday before Easter Sunday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 293,
+        "ID": "293",
+        "Date": "20270328",
+        "Holiday Name": "Easter Sunday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 294,
+        "ID": "294",
+        "Date": "20270329",
+        "Holiday Name": "Easter Monday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 295,
+        "ID": "295",
+        "Date": "20270425",
+        "Holiday Name": "ANZAC Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 296,
+        "ID": "296",
+        "Date": "20270614",
+        "Holiday Name": "King's Birthday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 297,
+        "ID": "297",
+        "Date": "TBD",
+        "Holiday Name": "Friday before the AFL Grand Final",
+        "Information": "Date subject to AFL Grand Final schedule. Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 298,
+        "ID": "298",
+        "Date": "20271102",
+        "Holiday Name": "Melbourne Cup",
+        "Information": "Melbourne Cup Day public holiday for Victoria, unless an alternate local holiday has been arranged by a non-metropolitan council. Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 299,
+        "ID": "299",
+        "Date": "20271225",
+        "Holiday Name": "Christmas Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 300,
+        "ID": "300",
+        "Date": "20271227",
+        "Holiday Name": "Christmas Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 301,
+        "ID": "301",
+        "Date": "20271226",
+        "Holiday Name": "Boxing Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 302,
+        "ID": "302",
+        "Date": "20271228",
+        "Holiday Name": "Boxing Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 303,
+        "ID": "303",
+        "Date": "20280101",
+        "Holiday Name": "New Year's Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 304,
+        "ID": "304",
+        "Date": "20280103",
+        "Holiday Name": "New Year's Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 305,
+        "ID": "305",
+        "Date": "20280126",
+        "Holiday Name": "Australia Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 306,
+        "ID": "306",
+        "Date": "20280313",
+        "Holiday Name": "Labour Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 307,
+        "ID": "307",
+        "Date": "20280414",
+        "Holiday Name": "Good Friday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 308,
+        "ID": "308",
+        "Date": "20280415",
+        "Holiday Name": "Saturday before Easter Sunday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 309,
+        "ID": "309",
+        "Date": "20280416",
+        "Holiday Name": "Easter Sunday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 310,
+        "ID": "310",
+        "Date": "20280417",
+        "Holiday Name": "Easter Monday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 311,
+        "ID": "311",
+        "Date": "20280425",
+        "Holiday Name": "ANZAC Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 312,
+        "ID": "312",
+        "Date": "20280612",
+        "Holiday Name": "King's Birthday",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 313,
+        "ID": "313",
+        "Date": "TBD",
+        "Holiday Name": "Friday before the AFL Grand Final",
+        "Information": "Date subject to AFL Grand Final schedule. Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 314,
+        "ID": "314",
+        "Date": "20281107",
+        "Holiday Name": "Melbourne Cup",
+        "Information": "Melbourne Cup Day public holiday for Victoria, unless an alternate local holiday has been arranged by a non-metropolitan council. Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 315,
+        "ID": "315",
+        "Date": "20281225",
+        "Holiday Name": "Christmas Day",
+        "Information": "Public holiday in Victoria.",
+        "More Information": "https://business.vic.gov.au/business-information/public-holidays",
+        "Jurisdiction": "vic"
+      },
+      {
+        "_id": 316,
+        "ID": "316",
         "Date": "20281226",
         "Holiday Name": "Boxing Day",
         "Information": "Public holiday in Victoria.",
@@ -2322,8 +2853,8 @@
         "Jurisdiction": "vic"
       },
       {
-        "_id": 258,
-        "ID": "258",
+        "_id": 317,
+        "ID": "317",
         "Date": "20260101",
         "Holiday Name": "New Year's Day",
         "Information": "Public holiday in Western Australia.",
@@ -2331,8 +2862,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 259,
-        "ID": "259",
+        "_id": 318,
+        "ID": "318",
         "Date": "20270101",
         "Holiday Name": "New Year's Day",
         "Information": "Public holiday in Western Australia.",
@@ -2340,8 +2871,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 260,
-        "ID": "260",
+        "_id": 319,
+        "ID": "319",
         "Date": "20260126",
         "Holiday Name": "Australia Day",
         "Information": "Public holiday in Western Australia.",
@@ -2349,8 +2880,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 261,
-        "ID": "261",
+        "_id": 320,
+        "ID": "320",
         "Date": "20270126",
         "Holiday Name": "Australia Day",
         "Information": "Public holiday in Western Australia.",
@@ -2358,8 +2889,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 262,
-        "ID": "262",
+        "_id": 321,
+        "ID": "321",
         "Date": "20260302",
         "Holiday Name": "Labour Day",
         "Information": "Public holiday in Western Australia.",
@@ -2367,8 +2898,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 263,
-        "ID": "263",
+        "_id": 322,
+        "ID": "322",
         "Date": "20270301",
         "Holiday Name": "Labour Day",
         "Information": "Public holiday in Western Australia.",
@@ -2376,8 +2907,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 264,
-        "ID": "264",
+        "_id": 323,
+        "ID": "323",
         "Date": "20260403",
         "Holiday Name": "Good Friday",
         "Information": "Public holiday in Western Australia.",
@@ -2385,8 +2916,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 265,
-        "ID": "265",
+        "_id": 324,
+        "ID": "324",
         "Date": "20270326",
         "Holiday Name": "Good Friday",
         "Information": "Public holiday in Western Australia.",
@@ -2394,8 +2925,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 266,
-        "ID": "266",
+        "_id": 325,
+        "ID": "325",
         "Date": "20260405",
         "Holiday Name": "Easter Sunday",
         "Information": "Public holiday in Western Australia.",
@@ -2403,8 +2934,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 267,
-        "ID": "267",
+        "_id": 326,
+        "ID": "326",
         "Date": "20270328",
         "Holiday Name": "Easter Sunday",
         "Information": "Public holiday in Western Australia.",
@@ -2412,8 +2943,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 268,
-        "ID": "268",
+        "_id": 327,
+        "ID": "327",
         "Date": "20260406",
         "Holiday Name": "Easter Monday",
         "Information": "Public holiday in Western Australia.",
@@ -2421,8 +2952,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 269,
-        "ID": "269",
+        "_id": 328,
+        "ID": "328",
         "Date": "20270329",
         "Holiday Name": "Easter Monday",
         "Information": "Public holiday in Western Australia.",
@@ -2430,8 +2961,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 270,
-        "ID": "270",
+        "_id": 329,
+        "ID": "329",
         "Date": "20260425",
         "Holiday Name": "Anzac Day",
         "Information": "Public holiday in Western Australia.",
@@ -2439,8 +2970,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 271,
-        "ID": "271",
+        "_id": 330,
+        "ID": "330",
         "Date": "20260427",
         "Holiday Name": "Anzac Day",
         "Information": "Public holiday in Western Australia.",
@@ -2448,8 +2979,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 272,
-        "ID": "272",
+        "_id": 331,
+        "ID": "331",
         "Date": "20270425",
         "Holiday Name": "Anzac Day",
         "Information": "Public holiday in Western Australia.",
@@ -2457,8 +2988,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 273,
-        "ID": "273",
+        "_id": 332,
+        "ID": "332",
         "Date": "20270426",
         "Holiday Name": "Anzac Day",
         "Information": "Public holiday in Western Australia.",
@@ -2466,8 +2997,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 274,
-        "ID": "274",
+        "_id": 333,
+        "ID": "333",
         "Date": "20260601",
         "Holiday Name": "Western Australia Day",
         "Information": "Public holiday in Western Australia.",
@@ -2475,8 +3006,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 275,
-        "ID": "275",
+        "_id": 334,
+        "ID": "334",
         "Date": "20270607",
         "Holiday Name": "Western Australia Day",
         "Information": "Public holiday in Western Australia.",
@@ -2484,8 +3015,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 276,
-        "ID": "276",
+        "_id": 335,
+        "ID": "335",
         "Date": "20260928",
         "Holiday Name": "King's Birthday",
         "Information": "Public holiday in Western Australia.",
@@ -2493,8 +3024,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 277,
-        "ID": "277",
+        "_id": 336,
+        "ID": "336",
         "Date": "20270927",
         "Holiday Name": "King's Birthday",
         "Information": "Public holiday in Western Australia.",
@@ -2502,8 +3033,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 278,
-        "ID": "278",
+        "_id": 337,
+        "ID": "337",
         "Date": "20261225",
         "Holiday Name": "Christmas Day",
         "Information": "Public holiday in Western Australia.",
@@ -2511,8 +3042,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 279,
-        "ID": "279",
+        "_id": 338,
+        "ID": "338",
         "Date": "20271225",
         "Holiday Name": "Christmas Day",
         "Information": "Public holiday in Western Australia.",
@@ -2520,8 +3051,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 280,
-        "ID": "280",
+        "_id": 339,
+        "ID": "339",
         "Date": "20271227",
         "Holiday Name": "Christmas Day",
         "Information": "Public holiday in Western Australia.",
@@ -2529,8 +3060,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 281,
-        "ID": "281",
+        "_id": 340,
+        "ID": "340",
         "Date": "20261226",
         "Holiday Name": "Boxing Day",
         "Information": "Public holiday in Western Australia.",
@@ -2538,8 +3069,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 282,
-        "ID": "282",
+        "_id": 341,
+        "ID": "341",
         "Date": "20261228",
         "Holiday Name": "Boxing Day",
         "Information": "Public holiday in Western Australia.",
@@ -2547,8 +3078,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 283,
-        "ID": "283",
+        "_id": 342,
+        "ID": "342",
         "Date": "20271226",
         "Holiday Name": "Boxing Day",
         "Information": "Public holiday in Western Australia.",
@@ -2556,8 +3087,8 @@
         "Jurisdiction": "wa"
       },
       {
-        "_id": 284,
-        "ID": "284",
+        "_id": 343,
+        "ID": "343",
         "Date": "20271228",
         "Holiday Name": "Boxing Day",
         "Information": "Public holiday in Western Australia.",
